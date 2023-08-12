@@ -26,7 +26,7 @@ Per NVIDIA, the first order of business is to install the latest Game Ready driv
 
 I have an NVIDIA RTX 3090, so filled out the form as such:
 
-<img src="images/Screenshot 2023-08-12 063805.png" alt="Image"/>
+![Alt text of the image](https://github.com/bmaltais/cog-sdxl-webui/blob/master/images/Screenshot 2023-08-12 063805.png)
 
 Click "search", and follow the dialogue to download and install the driver.
 
