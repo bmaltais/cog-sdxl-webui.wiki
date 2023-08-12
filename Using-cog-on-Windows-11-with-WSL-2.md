@@ -26,7 +26,7 @@ Per NVIDIA, the first order of business is to install the latest Game Ready driv
 
 I have an NVIDIA RTX 3090, so filled out the form as such:
 
-[a form showing the correct model number selected for an RTX 2070 Super](images/Screenshot 2023-08-12 063805.png)
+<img src="images/Screenshot 2023-08-12 063805.png" alt="Image"/>
 
 Click "search", and follow the dialogue to download and install the driver.
 
