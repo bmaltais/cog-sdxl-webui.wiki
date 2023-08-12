@@ -46,17 +46,17 @@ Ubuntu 22.04 will be installed.
 
 Enter the desired username and password.
 
-[image](images/Screenshot 2023-08-12 064417.png)
+[image](https://raw.githubusercontent.com/bmaltais/cog-sdxl-webui/main/images/Screenshot 2023-08-12 064417.png)
 
 Once WSL 2 is installed and running proceed with the next steps.
 
 Make sure you are running Ubuntu 22.04.2 LTS. Open the Microsoft Store and search for ubuntu:
 
-[image](images/Screenshot 2023-08-12 070210.png)
+[image](https://raw.githubusercontent.com/bmaltais/cog-sdxl-webui/main/images/Screenshot 2023-08-12 070210.png)
 
 If not already installed, install it. If already installed, congratulation. Open it.
 
-![image](images/Screenshot 2023-08-12 070444.png)
+![image](https://raw.githubusercontent.com/bmaltais/cog-sdxl-webui/main/images/Screenshot 2023-08-12 070444.png)
 
 ## 3. Configure CUDA WSL-Ubuntu Toolkit
 
@@ -66,7 +66,7 @@ Important: you should _never_ use instructions for installing CUDA-toolkit in a 
 
 First, open the new WSL 2 Ubuntu in the Windows terminal application:
 
-[image](images/Screenshot 2023-08-12 065103.png)
+[image](https://raw.githubusercontent.com/bmaltais/cog-sdxl-webui/main/images/Screenshot 2023-08-12 065103.png)
 
 This should drop you into your running linux VM. Now you can run the following bash commands to install the correct version of cuda-toolkit for WSL-Ubuntu. Note that the version of CUDA used below may not be the version of CUDA your GPU supports. You can look at the available cuda toolkit versions available at: https://developer.nvidia.com/cuda-toolkit-archive
 
