@@ -94,9 +94,26 @@ Once installed, run `Docker Desktop`, you can ignore the first-run tutorial. Go 
 
 Reboot your computer one more time.
 
-## 5. Install `cog` and pull an image
+## 5. Setup WSL 2 docker and Install `cog` and pull an image
 
 Open the new WSL 2 Ubuntu in the Windows terminal application.
+
+Run:
+
+```bash
+sudo usermod -aG docker $USER
+wsl.exe --shutdown
+```
+
+This will shutdown WSL2 and will force a restart. This is all good. Once WSL 2 restart (you may need to hit the enter key inside the Terminal window) type:
+
+```bash
+docker ps
+```
+
+You should see something like `CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES`
+
+If not, troubleshoot untilrunning the command gives the output above.
 
 Download and install `cog` inside the VM:
 
